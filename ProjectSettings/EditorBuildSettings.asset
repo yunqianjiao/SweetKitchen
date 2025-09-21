@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/SplashScreen.unity
+    guid: eab6c9a6e844ed04ab6ece3ecd076c87
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: ee9b294ee3a899d47bca437093f130f1
+  - enabled: 1
+    path: Assets/Scenes/DifficultySelect.unity
+    guid: c512af7a10369ed46b21cef209e4eced
+  - enabled: 1
+    path: Assets/Scenes/Gameplay.unity
+    guid: e6813b1a1a51813468ab96803f61a8c2
+  - enabled: 1
+    path: Assets/Scenes/GameOver.unity
+    guid: 8c4e8b377437f9649a6819038941791b
+  - enabled: 1
+    path: Assets/Scenes/SuccessScene.unity
+    guid: 7cf5b4daa170da241a88720465cbe101
+  m_configObjects: {}

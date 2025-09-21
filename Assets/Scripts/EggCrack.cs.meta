@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 85b41eee286c7e5438ff99d099bb2e75
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - yolkPrefab: {fileID: 8062443799900645267, guid: 0c1ee432b4c21254ebded09cb562f8b7, type: 3}
+  - crackSound: {fileID: 8300000, guid: 38405f58cc1d280468c3144514917e07, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
